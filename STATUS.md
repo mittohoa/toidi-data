@@ -1,6 +1,6 @@
 # Trạng thái dữ liệu
 
-Kiểm tra lần cuối: **16/11/2026 06:40** (giờ VN) — kết quả: **failure**
+Kiểm tra lần cuối: **23/11/2026 07:33** (giờ VN) — kết quả: **failure**
 
 Bản phát hành mới nhất: `data-20260927-2251`
 
